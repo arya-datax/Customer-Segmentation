@@ -1,0 +1,110 @@
+drift_details:
+  AcceptedCmp1:
+    drift: &id001 !!python/object/apply:numpy._core.multiarray.scalar
+    - !!python/object/apply:numpy.dtype
+      args:
+      - b1
+      - false
+      - true
+      state: !!python/tuple
+      - 3
+      - '|'
+      - null
+      - null
+      - null
+      - -1
+      - -1
+      - 0
+    - !!binary |
+      AA==
+    ks_statistic: 0.025669642857142856
+    p_value: 0.9694614822426435
+  AcceptedCmp2:
+    drift: *id001
+    ks_statistic: 0.0
+    p_value: 1.0
+  AcceptedCmp3:
+    drift: *id001
+    ks_statistic: 0.010044642857142858
+    p_value: 0.9999999999999074
+  AcceptedCmp4:
+    drift: *id001
+    ks_statistic: 0.004464285714285714
+    p_value: 1.0
+  AcceptedCmp5:
+    drift: *id001
+    ks_statistic: 0.00390625
+    p_value: 1.0
+  Complain:
+    drift: *id001
+    ks_statistic: 0.0005580357142857143
+    p_value: 1.0
+  Income:
+    drift: *id001
+    ks_statistic: 0.03823594193820271
+    p_value: 0.6592706923718907
+  Kidhome:
+    drift: *id001
+    ks_statistic: 0.023995535714285716
+    p_value: 0.9842913143016133
+  MntFishProducts:
+    drift: *id001
+    ks_statistic: 0.03459821428571429
+    p_value: 0.7763117656186509
+  MntFruits:
+    drift: *id001
+    ks_statistic: 0.032924107142857144
+    p_value: 0.824707347343736
+  MntGoldProds:
+    drift: *id001
+    ks_statistic: 0.04017857142857143
+    p_value: 0.6007769243353126
+  MntMeatProducts:
+    drift: *id001
+    ks_statistic: 0.030691964285714284
+    p_value: 0.8822010860264868
+  MntSweetProducts:
+    drift: *id001
+    ks_statistic: 0.04966517857142857
+    p_value: 0.3331748922275842
+  MntWines:
+    drift: *id001
+    ks_statistic: 0.023995535714285716
+    p_value: 0.9842913143016133
+  NumCatalogPurchases:
+    drift: *id001
+    ks_statistic: 0.024553571428571428
+    p_value: 0.980077861163575
+  NumDealsPurchases:
+    drift: *id001
+    ks_statistic: 0.030133928571428572
+    p_value: 0.8949941328842058
+  NumStorePurchases:
+    drift: *id001
+    ks_statistic: 0.033482142857142856
+    p_value: 0.8089926046221851
+  NumWebPurchases:
+    drift: *id001
+    ks_statistic: 0.016183035714285716
+    p_value: 0.9999764809232474
+  NumWebVisitsMonth:
+    drift: *id001
+    ks_statistic: 0.030133928571428572
+    p_value: 0.8949941328842058
+  Recency:
+    drift: *id001
+    ks_statistic: 0.025111607142857144
+    p_value: 0.975147778381817
+  Response:
+    drift: *id001
+    ks_statistic: 0.006138392857142857
+    p_value: 1.0
+  Teenhome:
+    drift: *id001
+    ks_statistic: 0.0016741071428571428
+    p_value: 1.0
+  Year_Birth:
+    drift: *id001
+    ks_statistic: 0.06138392857142857
+    p_value: 0.13098423594532313
+drift_detected: false
